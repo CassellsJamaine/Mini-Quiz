@@ -61,7 +61,7 @@ const quizQuestions = [
                 {text: 'Chelsea', correct: false},
                 {text: 'Manchester City', correct: false},
                 {text: 'Leicester', correct: true},
-                {text: 'Manchest United', correct: false},
+                {text: 'Manchester United', correct: false},
             
         ],
     },
